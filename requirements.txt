@@ -1,0 +1,44 @@
+# Sadabahar Restaurant Chatbot — Python Dependencies
+# Python 3.10+
+# Install: pip install -r requirements.txt
+
+# 1. Web Framework
+fastapi[standard]
+uvicorn[standard]
+gunicorn
+
+# 2. Request / Response Handling
+pydantic
+pydantic-settings
+python-multipart
+httpx
+
+# 3. LangChain — LLM Framework
+langchain
+langchain-core
+langchain-google-genai
+langchain-community
+google-generativeai
+
+# 4. Memory & Storage
+redis
+
+# 5. Environment & Configuration
+python-dotenv
+
+# 6. Logging & Monitoring
+loguru
+
+# 7. Utilities
+tenacity
+python-dateutil
+
+# 8. Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# 9. Dev / Code Quality
+black
+isort
+flake8
